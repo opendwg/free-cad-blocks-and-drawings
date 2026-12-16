@@ -1,0 +1,14 @@
+{
+  "description": "6-byte ASCII version signatures at byte offset 0..5 of AutoCAD DWG files (inspected locally via File.slice(0, 64))",
+  "signatures": [
+    { "code": "AC1009", "release": "AutoCAD R11 / R12", "browser_render": "header_detect_only", "notes": "Detected locally; recommend saving as R13+ or DXF for full render" },
+    { "code": "AC1012", "release": "AutoCAD R13", "browser_render": "supported" },
+    { "code": "AC1014", "release": "AutoCAD R14", "browser_render": "supported" },
+    { "code": "AC1015", "release": "AutoCAD 2000 / 2000i / 2002", "browser_render": "supported" },
+    { "code": "AC1018", "release": "AutoCAD 2004 / 2005 / 2006", "browser_render": "supported" },
+    { "code": "AC1021", "release": "AutoCAD 2007 / 2008 / 2009", "browser_render": "supported" },
+    { "code": "AC1024", "release": "AutoCAD 2010 / 2011 / 2012", "browser_render": "supported" },
+    { "code": "AC1027", "release": "AutoCAD 2013 / 2014 / 2015 / 2016 / 2017", "browser_render": "supported" },
+    { "code": "AC1032", "release": "AutoCAD 2018 – 2026", "browser_render": "supported" }
+  ]
+}
