@@ -1,0 +1,479 @@
+{
+  "collection": "free-cad-blocks-and-drawings",
+  "license": "MIT",
+  "format": "ASCII DXF AC1009 (AutoCAD R12) with $INSUNITS=4 (mm)",
+  "total_drawings": 20,
+  "categories": [
+    "architecture",
+    "electrical",
+    "furniture",
+    "mechanical",
+    "title-blocks"
+  ],
+  "drawings": [
+    {
+      "file": "architecture/single-swing-door-900mm.dxf",
+      "category": "architecture",
+      "title": "Single Swing Door (900 mm)",
+      "description": "Standard 900mm clear opening hinged door in 200mm wall",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 3767,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-DOOR",
+        "A-DOOR-SWING",
+        "A-FURN",
+        "A-FURN-DASH",
+        "A-WALL"
+      ],
+      "entity_count": 32,
+      "dimensions_mm": {
+        "width": 1806.15,
+        "height": 1285.3
+      },
+      "preview": "previews/architecture/single-swing-door-900mm.png"
+    },
+    {
+      "file": "architecture/double-sliding-window-1800mm.dxf",
+      "category": "architecture",
+      "title": "Double Sliding Window (1800 mm)",
+      "description": "1800mm wide double-track aluminum sliding window in 200mm wall",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 3752,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-GLAZ",
+        "A-WALL"
+      ],
+      "entity_count": 31,
+      "dimensions_mm": {
+        "width": 2763.79,
+        "height": 644.9
+      },
+      "preview": "previews/architecture/double-sliding-window-1800mm.png"
+    },
+    {
+      "file": "architecture/l-shape-staircase-plan.dxf",
+      "category": "architecture",
+      "title": "L-Shape Staircase Plan",
+      "description": "90-degree quarter-turn staircase (1000mm flight, 280mm treads, 14 risers)",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 5521,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-FURN",
+        "A-STAIR",
+        "A-WALL"
+      ],
+      "entity_count": 61,
+      "dimensions_mm": {
+        "width": 3366.03,
+        "height": 3831.6
+      },
+      "preview": "previews/architecture/l-shape-staircase-plan.png"
+    },
+    {
+      "file": "architecture/studio-apartment-floorplan.dxf",
+      "category": "architecture",
+      "title": "Studio Apartment Floorplan (7.2 x 5.4 m)",
+      "description": "Complete 39 m2 studio apartment plan with walls, doors, windows, kitchen, bath & furniture",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 11911,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-DOOR",
+        "A-DOOR-SWING",
+        "A-EQPM",
+        "A-FURN",
+        "A-FURN-DASH",
+        "A-GLAZ",
+        "A-WALL"
+      ],
+      "entity_count": 100,
+      "dimensions_mm": {
+        "width": 8072.4,
+        "height": 6075.93
+      },
+      "preview": "previews/architecture/studio-apartment-floorplan.png"
+    },
+    {
+      "file": "architecture/office-meeting-room-layout.dxf",
+      "category": "architecture",
+      "title": "Office Meeting Room Layout (10-Person)",
+      "description": "6600x4500mm executive conference room with 10 seats, AV wall & glazed corridor",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 14143,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-DOOR",
+        "A-DOOR-SWING",
+        "A-EQPM",
+        "A-FURN",
+        "A-GLAZ",
+        "A-WALL"
+      ],
+      "entity_count": 199,
+      "dimensions_mm": {
+        "width": 7401.2,
+        "height": 5118.27
+      },
+      "preview": "previews/architecture/office-meeting-room-layout.png"
+    },
+    {
+      "file": "furniture/living-room-sofa-set.dxf",
+      "category": "furniture",
+      "title": "Living Room Sofa Set",
+      "description": "3-seat sofa, 2 armchairs, coffee table, side table & area rug",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 8149,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-EQPM",
+        "A-FURN",
+        "A-FURN-DASH",
+        "A-GLAZ"
+      ],
+      "entity_count": 94,
+      "dimensions_mm": {
+        "width": 4105.2,
+        "height": 3378.85
+      },
+      "preview": "previews/furniture/living-room-sofa-set.png"
+    },
+    {
+      "file": "furniture/dining-table-6-seat.dxf",
+      "category": "furniture",
+      "title": "Dining Table (6-Seat Set)",
+      "description": "1800x950mm dining table with 6 chairs and clearance zone",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 8404,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-EQPM",
+        "A-FURN",
+        "A-FURN-DASH"
+      ],
+      "entity_count": 127,
+      "dimensions_mm": {
+        "width": 3205.38,
+        "height": 2238.75
+      },
+      "preview": "previews/furniture/dining-table-6-seat.png"
+    },
+    {
+      "file": "furniture/bedroom-queen-bed-nightstands.dxf",
+      "category": "furniture",
+      "title": "Bedroom Queen Bed & Nightstands",
+      "description": "1600x2050mm queen bed with pillows, duvet fold & dual 500mm nightstands",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 5077,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-EQPM",
+        "A-FURN",
+        "A-FURN-DASH",
+        "A-WALL"
+      ],
+      "entity_count": 58,
+      "dimensions_mm": {
+        "width": 3244.64,
+        "height": 2632.32
+      },
+      "preview": "previews/furniture/bedroom-queen-bed-nightstands.png"
+    },
+    {
+      "file": "furniture/office-workstation-desk-chair.dxf",
+      "category": "furniture",
+      "title": "Office Workstation Desk & Chair",
+      "description": "1600x800mm desk with dual monitors, pedestal drawer & ergonomic swivel chair",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 6310,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-EQPM",
+        "A-FURN",
+        "A-FURN-DASH"
+      ],
+      "entity_count": 85,
+      "dimensions_mm": {
+        "width": 1926.16,
+        "height": 1618.88
+      },
+      "preview": "previews/furniture/office-workstation-desk-chair.png"
+    },
+    {
+      "file": "furniture/bathroom-vanity-toilet-shower.dxf",
+      "category": "furniture",
+      "title": "Bathroom Vanity, Toilet & Shower",
+      "description": "3-fixture bathroom layout (2600x1800mm) with vanity, WC & 900x900 shower",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 5851,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-ANNO-TEXT",
+        "A-DOOR-SWING",
+        "A-EQPM",
+        "A-FURN-DASH",
+        "A-GLAZ",
+        "A-WALL"
+      ],
+      "entity_count": 63,
+      "dimensions_mm": {
+        "width": 2900.0,
+        "height": 2247.92
+      },
+      "preview": "previews/furniture/bathroom-vanity-toilet-shower.png"
+    },
+    {
+      "file": "title-blocks/iso-a4-landscape-titleblock.dxf",
+      "category": "title-blocks",
+      "title": "ISO A4 Landscape Title Block (297 x 210 mm)",
+      "description": "ISO 5457 / 7200 compliant A4 landscape drawing border, zone grid & title block",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 5858,
+      "layers": [
+        "0",
+        "T-BRDR",
+        "T-GRID",
+        "T-TEXT"
+      ],
+      "entity_count": 72,
+      "dimensions_mm": {
+        "width": 297.0,
+        "height": 210.0
+      },
+      "preview": "previews/title-blocks/iso-a4-landscape-titleblock.png"
+    },
+    {
+      "file": "title-blocks/iso-a3-landscape-titleblock.dxf",
+      "category": "title-blocks",
+      "title": "ISO A3 Landscape Title Block (420 x 297 mm)",
+      "description": "ISO 5457 / 7200 A3 landscape border, zone grid, title block & revision table",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 7839,
+      "layers": [
+        "0",
+        "T-BRDR",
+        "T-GRID",
+        "T-TEXT"
+      ],
+      "entity_count": 102,
+      "dimensions_mm": {
+        "width": 420.0,
+        "height": 297.0
+      },
+      "preview": "previews/title-blocks/iso-a3-landscape-titleblock.png"
+    },
+    {
+      "file": "title-blocks/arch-d-metric-border-titleblock.dxf",
+      "category": "title-blocks",
+      "title": "ARCH D Metric Title Block (914 x 610 mm)",
+      "description": "Architectural ARCH D sheet border with vertical right-hand title strip, north arrow & revision log",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 2993,
+      "layers": [
+        "0",
+        "T-BRDR",
+        "T-GRID",
+        "T-TEXT"
+      ],
+      "entity_count": 28,
+      "dimensions_mm": {
+        "width": 914.0,
+        "height": 610.0
+      },
+      "preview": "previews/title-blocks/arch-d-metric-border-titleblock.png"
+    },
+    {
+      "file": "mechanical/mounting-bracket-plate-100x60.dxf",
+      "category": "mechanical",
+      "title": "Mounting Bracket Plate (100 x 60 mm)",
+      "description": "CNC 100x60x8mm bracket plate with R8 fillets, 4x M8 holes & central Ø26 bore",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 4302,
+      "layers": [
+        "0",
+        "M-CNTR",
+        "M-DIMS",
+        "M-HIDN",
+        "M-PART",
+        "M-TEXT"
+      ],
+      "entity_count": 57,
+      "dimensions_mm": {
+        "width": 158.98,
+        "height": 102.62
+      },
+      "preview": "previews/mechanical/mounting-bracket-plate-100x60.png"
+    },
+    {
+      "file": "mechanical/pipe-flange-dn50-4bolt.dxf",
+      "category": "mechanical",
+      "title": "Pipe Flange DN50 (4-Bolt PN16)",
+      "description": "EN 1092-1 DN50 4-bolt pipe flange with OD 165, PCD 125, Bore 60.3 & side cross-section",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 4254,
+      "layers": [
+        "0",
+        "M-CNTR",
+        "M-DIMS",
+        "M-HIDN",
+        "M-PART",
+        "M-TEXT"
+      ],
+      "entity_count": 45,
+      "dimensions_mm": {
+        "width": 297.0,
+        "height": 214.74
+      },
+      "preview": "previews/mechanical/pipe-flange-dn50-4bolt.png"
+    },
+    {
+      "file": "mechanical/spur-gear-24-teeth-profile.dxf",
+      "category": "mechanical",
+      "title": "Spur Gear (24 Teeth, Module 3)",
+      "description": "24-tooth spur gear profile (m=3, PCD=72mm, OD=78mm, Ø24 bore with 8mm keyway)",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 11437,
+      "layers": [
+        "0",
+        "M-CNTR",
+        "M-DIMS",
+        "M-PART",
+        "M-TEXT"
+      ],
+      "entity_count": 26,
+      "dimensions_mm": {
+        "width": 107.88,
+        "height": 102.54
+      },
+      "preview": "previews/mechanical/spur-gear-24-teeth-profile.png"
+    },
+    {
+      "file": "mechanical/hex-bolt-m10-orthographic.dxf",
+      "category": "mechanical",
+      "title": "Hex Bolt M10 x 50 (Orthographic)",
+      "description": "ISO 4014 M10x50 hex bolt orthographic front & top views with thread lines",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 3814,
+      "layers": [
+        "0",
+        "M-CNTR",
+        "M-DIMS",
+        "M-HIDN",
+        "M-PART",
+        "M-TEXT"
+      ],
+      "entity_count": 38,
+      "dimensions_mm": {
+        "width": 83.86,
+        "height": 78.66
+      },
+      "preview": "previews/mechanical/hex-bolt-m10-orthographic.png"
+    },
+    {
+      "file": "electrical/lighting-and-switch-symbols.dxf",
+      "category": "electrical",
+      "title": "Lighting & Switch CAD Symbols (IEC/AIA)",
+      "description": "12 standard architectural lighting luminaire and control switch symbols",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 6358,
+      "layers": [
+        "0",
+        "E-BUS",
+        "E-LITE",
+        "E-SYMB",
+        "E-TEXT",
+        "E-WIRE",
+        "T-GRID"
+      ],
+      "entity_count": 56,
+      "dimensions_mm": {
+        "width": 3600.0,
+        "height": 3040.0
+      },
+      "preview": "previews/electrical/lighting-and-switch-symbols.png"
+    },
+    {
+      "file": "electrical/power-outlet-panel-symbols.dxf",
+      "category": "electrical",
+      "title": "Power Outlet & Panel Symbols",
+      "description": "12 standard power receptacle, data, distribution panel & grounding symbols",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 7531,
+      "layers": [
+        "0",
+        "E-BUS",
+        "E-POWR",
+        "E-SYMB",
+        "E-TEXT",
+        "E-WIRE",
+        "T-GRID"
+      ],
+      "entity_count": 58,
+      "dimensions_mm": {
+        "width": 3600.0,
+        "height": 3040.0
+      },
+      "preview": "previews/electrical/power-outlet-panel-symbols.png"
+    },
+    {
+      "file": "electrical/single-line-distribution-diagram.dxf",
+      "category": "electrical",
+      "title": "Single-Line Distribution Diagram (400V 3P)",
+      "description": "Commercial 400V/230V 3-phase main distribution panel single-line schematic with 6 outgoing feeders",
+      "dxf_version": "AC1009 (R12)",
+      "units": "mm ($INSUNITS=4)",
+      "bytes": 7402,
+      "layers": [
+        "0",
+        "E-BUS",
+        "E-POWR",
+        "E-SYMB",
+        "E-TEXT",
+        "E-WIRE"
+      ],
+      "entity_count": 85,
+      "dimensions_mm": {
+        "width": 5292.8,
+        "height": 3672.0
+      },
+      "preview": "previews/electrical/single-line-distribution-diagram.png"
+    }
+  ]
+}
